@@ -37,7 +37,7 @@ A web-based **Health & Fitness Calculator** that helps users analyze their healt
 ## 🚀 How to Run
 1. Download / clone this repository:
    ```bash
-   git clone https://github.com/your-username/harsh_health_advanced.git
+   git clone https://github.com/your-harshvardhanbth/Health-Calculator-V2
    ```
 2. Open `index.html` in your browser.  
 3. Enter your details (name, age, weight, height, sex, activity level, diseases).  
@@ -46,8 +46,6 @@ A web-based **Health & Fitness Calculator** that helps users analyze their healt
 
 ## 📸 Screenshots
 *(Add your screenshots here)*  
-
-## 👨‍💻 Author
 **Harsh Project**  
 Footer branding: `harshvardhanbth`  
 
